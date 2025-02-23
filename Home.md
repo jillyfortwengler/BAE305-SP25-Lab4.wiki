@@ -51,11 +51,11 @@ Finally, build a differentiating op amp as shown in Figure 7. Set the function g
 
 ### Circuit 2: Moderate Gain Inverting Op Amp
 The gain for Circuit 2 is Voltage out divided by Voltage in.
-(Vo/Vi)=(2)/(0.05)= 40. This value can be checked by dividing the resistor values (330/8.2)=40.24. Since the circuit is inverting the gain should be -40. 
+(Vo/Vi)=(2)/(0.05)= 40. This value can be checked by dividing the resistor values (330/8.2)=40.24. 
 
 ### Circuit 3: High Gain Inverting Op Amp
 The gain for Circuit 3 is Voltage out divided by Voltage in.
-(Vo/Vi)=(13.2)/(0.008)= 1650. This value can be checked by dividing the resistor values (1500000/1000)=1500. Since the circuit is inverting the gain should be negative. 
+(Vo/Vi)=(13.2)/(0.008)= 1650. This value can be checked by dividing the resistor values (1500000/1000)=1500. 
 
 ## Part 2 - Op Amps and Frequency Response
 ### Circuit 4: Voltage Follower Op Amp
@@ -71,12 +71,14 @@ Upon increasing the frequency, Vin stayed constant while Vout decreased. The amp
 # Discussion 
 ## Part 1 - Limits of Op Amps
 a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
-*The unity gain inverting op amp doesn't amplify. The gain is equal to 1 as shown in Figure a where there is a constant slope of approximately 1. This circuit inverted the output voltage because they are the same voltage just opposite polarity. 
-*The moderate gain inverting op amp has a calculated gain of -40. This was found using the formula Vo/Vi. The gain was checked by calculating gain using the resistor values -(R2/R1)=-40. 
+*The unity gain inverting op amp doesn't amplify. The gain is equal to 1 as shown in Figure a where there is a constant slope of approximately 1.  
+*The moderate gain inverting op amp has a calculated gain of 40. This was found using the formula Vo/Vi. The gain was checked by calculating gain using the resistor values -(R2/R1)=40. 
+*The high gain inverting op amp has a calculated fain of 1650. The check calculation of resistors (R2/R1) is (1.5M/1k)=1500. Our measured gain was higher than the calculated gain using the values of the resistor. 
+Each amplifier circuit was measured to match its expected theoretical performance in relation to gain. The first circuit had the smallest gain of 1, the moderate gain was 40 and the high gain was 1650. 
 
 
 b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
-
+The maximum output voltage of an op amp circuit is limited by the power supply. The output voltage cannot be greater than the positive voltage supply or less than the negative voltage supply. The voltage must fall within that range. 
 
 c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
 negative voltage performance?
