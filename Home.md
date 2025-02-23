@@ -4,11 +4,11 @@ Welcome to the BAE305-SP25-Lab4 wiki!
 Jilly Fortwengler and Lauren Kargas
 
 2/24/2025
-## Introduction 
+# Introduction 
 In this lab, we studied operational amplifiers (op-amps). Op-amps amplify the voltage difference between two input signals. The Op Amps must be powered by two separate power supplies, one positive and one negative voltage, to work correctly. We analyzed different op amp circuits in this lab that includes: unity gain inverting op amp, moderate fain inverting op amp, high gain op amp, voltage follower op amp, integration op amp, and differentiating op amp circuit. By building these different circuits using the LM741 operational amplifier we were able to compare gain in each circuit. 
 
-## Methods (schematics, drawings, pictures)
-### Instruments and Components:
+# Methods 
+## Instruments and Components:
 * A Bread Board
 * Two DC Power supplies
 * A Function Generator
@@ -17,8 +17,8 @@ In this lab, we studied operational amplifiers (op-amps). Op-amps amplify the vo
 * Capacitors: 1nF and 100 nF
 * An LM741 Op Amp
 * A 10 kΩ trimmer potentiometer
-### Part 1 - Limits of Op Amps
-To begin, construct the unity gain inverting op amp circuit shown in Figure 2. Connect the positive and negative voltage supplies to drive the voltage divider. Collect voltage data shown in Table 1. To change the input voltage while collecting data, adjust the potentiometer (this adjusts the resistance). Voltage out should be measured at nine increments from -15 to 15 Volts shown in Table 1. Using this data, create graph for the expected gain. 
+## Part 1 - Limits of Op Amps
+To begin, construct the unity gain inverting op amp circuit shown in Figure 2. Connect the positive and negative voltage supplies to drive the voltage divider. Collect voltage data shown in Table 1. To change the input voltage while collecting data, adjust the potentiometer (this adjusts the resistance). Voltage out should be measured at nine increments from -15 to 15 Volts shown in Table 1. Using this data, create graph for the expected gain as shown in Figure a. 
 
 ![image](https://github.com/user-attachments/assets/3458e21a-1414-49c0-a089-20e2155a6c05)
 
@@ -30,7 +30,7 @@ The third circuit to be built is the high-gain inverting op amp circuit shown in
 
 ![image](https://github.com/user-attachments/assets/b0f41ac1-52f7-4579-8bb9-cf2969354505)
 
-### Part 2 - Op Amps and Frequency Response 
+## Part 2 - Op Amps and Frequency Response 
 Build a voltage follower op amp circuit as shown in Figure 5. Set the function generator to 1V and 2kHz. Confirm the input and output voltage is the same and collect Vo vs. Vi data using the oscilloscope. Adjust the frequency to see how the circuit behaves and determine the frequency limit for the 741 op amp. 
 
 ![image](https://github.com/user-attachments/assets/ffe78c50-f07c-4140-9cf6-85b92adecf2a)
@@ -43,11 +43,33 @@ Finally, build a differentiating op amp as shown in Figure 7. Set the function g
 
 ![image](https://github.com/user-attachments/assets/a05dfd73-604e-495b-8f17-f07d6284592f)
 
+# Results 
+## Part 1 - Limits of Op Amps
+### Circuit 1: Unity Gain Inverting Op Amp
+![image](https://github.com/user-attachments/assets/724102cc-1b25-4957-b4a7-8346c6d6f4b6)
+![image](https://github.com/user-attachments/assets/1e602820-e28b-460a-b270-d6dddd295538)
 
+### Circuit 2: Moderate Gain Inverting Op Amp
+The gain for Circuit 2 is Voltage out divided by Voltage in.
+(Vo/Vi)=(2)/(0.05)= 40. This value can be checked by dividing the resistor values (330/8.2)=40.24
+### Circuit 3: High Gain Inverting Op Amp
+The gain for Circuit 3 is Voltage out divided by Voltage in.
+(Vo/Vi)=(13.2)/(0.008)= 1650. This value can be checked by dividing the resistor values (1500000/1000)=1500.
 
+## Part 2 - Op Amps and Frequency Response
+### Circuit 4: Voltage Follower Op Amp
+The input and output voltage is the same. The gain can be estimated to equal one because the voltages are equal. The frequency limit is around 100K Ohms. At this point the oscilloscope readings were illegible.
+### Circuit 5: Integration Op Amp
+******INSERT PICTUREES OF DIFFERENT INPUT/OUPUT WAVEFORMS******
+Upon increasing the frequency, Vin stayed constant while Vout decreased. The amplitude of both waves increased when the voltage was increased and decreased when voltage was decreased. 
+### Circuit 6: Differentiating Op Amp
+******INSERT PICTUREES OF DIFFERENT INPUT/OUPUT WAVEFORMS******
 
-## Results (data or outcome tables, drawings, pictures)
-
-## Discussion (what to learn from results and discussion questions)
-
-## Conclusion (most important things learned from the lab)
+# Discussion 
+a. Compare the performance of each amplifier circuit to its expected theoretical performance with
+regard to gain.
+b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
+c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
+negative voltage performance?
+d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.
+# Conclusion 
