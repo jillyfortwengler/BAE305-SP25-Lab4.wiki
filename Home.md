@@ -51,25 +51,37 @@ Finally, build a differentiating op amp as shown in Figure 7. Set the function g
 
 ### Circuit 2: Moderate Gain Inverting Op Amp
 The gain for Circuit 2 is Voltage out divided by Voltage in.
-(Vo/Vi)=(2)/(0.05)= 40. This value can be checked by dividing the resistor values (330/8.2)=40.24
+(Vo/Vi)=(2)/(0.05)= 40. This value can be checked by dividing the resistor values (330/8.2)=40.24. Since the circuit is inverting the gain should be -40. 
+
 ### Circuit 3: High Gain Inverting Op Amp
 The gain for Circuit 3 is Voltage out divided by Voltage in.
-(Vo/Vi)=(13.2)/(0.008)= 1650. This value can be checked by dividing the resistor values (1500000/1000)=1500.
+(Vo/Vi)=(13.2)/(0.008)= 1650. This value can be checked by dividing the resistor values (1500000/1000)=1500. Since the circuit is inverting the gain should be negative. 
 
 ## Part 2 - Op Amps and Frequency Response
 ### Circuit 4: Voltage Follower Op Amp
 The input and output voltage is the same. The gain can be estimated to equal one because the voltages are equal. The frequency limit is around 100K Ohms. At this point the oscilloscope readings were illegible.
+
 ### Circuit 5: Integration Op Amp
 ******INSERT PICTUREES OF DIFFERENT INPUT/OUPUT WAVEFORMS******
 Upon increasing the frequency, Vin stayed constant while Vout decreased. The amplitude of both waves increased when the voltage was increased and decreased when voltage was decreased. 
+
 ### Circuit 6: Differentiating Op Amp
 ******INSERT PICTUREES OF DIFFERENT INPUT/OUPUT WAVEFORMS******
 
 # Discussion 
-a. Compare the performance of each amplifier circuit to its expected theoretical performance with
-regard to gain.
+## Part 1 - Limits of Op Amps
+a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+*The unity gain inverting op amp doesn't amplify. The gain is equal to 1 as shown in Figure a where there is a constant slope of approximately 1. This circuit inverted the output voltage because they are the same voltage just opposite polarity. 
+*The moderate gain inverting op amp has a calculated gain of -40. This was found using the formula Vo/Vi. The gain was checked by calculating gain using the resistor values -(R2/R1)=-40. 
+
+
 b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
+
+
 c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
 negative voltage performance?
+
+## Part 2 - Op Amps and Frequency Response 
 d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.
+
 # Conclusion 
