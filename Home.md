@@ -70,7 +70,7 @@ Upon increasing the frequency, Vin stayed constant while Vout decreased. The amp
 
 # Discussion 
 ## Part 1 - Limits of Op Amps
-a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+**a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
 
 * The unity gain inverting op amp doesn't amplify. The gain is equal to 1 as shown in Figure a where there is a constant slope of approximately 1.  
 * The moderate gain inverting op amp has a calculated gain of 40. This was found using the formula Vo/Vi. The gain was checked by calculating gain using the resistor values -(R2/R1)=40. 
@@ -79,14 +79,13 @@ a. Compare the performance of each amplifier circuit to its expected theoretical
 Each amplifier circuit was measured to match its expected theoretical performance in relation to gain. The first circuit had the smallest gain of 1, the moderate gain was 40 and the high gain was 1650. 
 
 
-b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
+**b. Comment on the limits of op-amp circuits with respect to maximum output voltage.**
 
 The maximum output voltage of an op amp circuit is limited by the power supply. The output voltage cannot be greater than the positive voltage supply or less than the negative voltage supply. The voltage must fall within that range. 
 
-c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
-negative voltage performance?
+**c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
 
 ## Part 2 - Op Amps and Frequency Response 
-d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.
+**d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.**
 
 # Conclusion 
