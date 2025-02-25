@@ -62,14 +62,16 @@ The gain for Circuit 3 is Voltage out divided by Voltage in.
 The input and output voltage is the same. The gain can be estimated to equal one because the voltages are equal. The frequency limit is around 100K Ohms. At this point the oscilloscope readings were illegible.
 
 ### Circuit 5: Integration Op Amp
-![IMG_2109](https://github.com/user-attachments/assets/455e4f76-37a4-476f-b031-b60ff15d3883)
-![IMG_2110](https://github.com/user-attachments/assets/fa6d7ce2-34e8-463a-993d-6f2579c20d65)
+<img width="582" alt="image" src="https://github.com/user-attachments/assets/01701a36-dc1d-486b-bd9f-5c04a4f33f68" />
+
+<img width="589" alt="image" src="https://github.com/user-attachments/assets/05a2c571-5215-4154-b581-2ad43e663384" />
+
 Upon increasing the frequency, Vin stayed constant while Vout decreased. The amplitude of both waves increased when the voltage was increased and decreased when voltage was decreased. 
 
 ### Circuit 6: Differentiating Op Amp
-![IMG_2117](https://github.com/user-attachments/assets/0cc86e17-9bb9-421e-bc4f-8a2b744c90b5)
-By using the rate of change of Vin, the differentiating op amp can convert the original wave into a more erratic complimentary wave. 
 <img width="576" alt="image" src="https://github.com/user-attachments/assets/56182cf7-f875-436c-a56d-439d6907c431" />
+
+By using the rate of change of Vin, the differentiating op amp can convert the original wave into a more erratic complimentary wave. 
 
 
 # Discussion 
