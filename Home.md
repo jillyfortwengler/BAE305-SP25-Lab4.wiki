@@ -5,7 +5,7 @@ Jilly Fortwengler and Lauren Kargas
 
 2/24/2025
 # Introduction 
-In this lab, we studied operational amplifiers (op-amps). Op-amps amplify the voltage difference between two input signals. The Op Amps must be powered by two separate power supplies, one positive and one negative voltage, to work correctly. We analyzed different op amp circuits in this lab that includes: unity gain inverting op amp, moderate fain inverting op amp, high gain op amp, voltage follower op amp, integration op amp, and differentiating op amp circuit. By building these different circuits using the LM741 operational amplifier we were able to compare gain in each circuit. 
+In this lab, we studied operational amplifiers (op-amps). Op-amps amplify the voltage difference between two input signals. The Op Amps must be powered by two separate power supplies, one positive and one negative voltage, to work correctly. We analyzed different op amp circuits in this lab that includes: unity gain inverting op amp, moderate gain inverting op amp, high gain op amp, voltage follower op amp, integration op amp, and differentiating op amp circuit. By building these different circuits using the LM741 operational amplifier we were able to compare gain in each circuit. 
 
 # Methods 
 ## Instruments and Components:
