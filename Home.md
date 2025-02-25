@@ -69,6 +69,7 @@ Upon increasing the frequency, Vin stayed constant while Vout decreased. The amp
 ### Circuit 6: Differentiating Op Amp
 ![IMG_2117](https://github.com/user-attachments/assets/0cc86e17-9bb9-421e-bc4f-8a2b744c90b5)
 By using the rate of change of Vin, the differentiating op amp can convert the original wave into a more erratic complimentary wave. 
+<img width="576" alt="image" src="https://github.com/user-attachments/assets/56182cf7-f875-436c-a56d-439d6907c431" />
 
 
 # Discussion 
@@ -87,10 +88,12 @@ Each amplifier circuit was measured to match its expected theoretical performanc
 The maximum output voltage of an op amp circuit is limited by the power supply. The output voltage cannot be greater than the positive voltage supply or less than the negative voltage supply. The voltage must fall within that range. 
 
 **c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
+
 For the most part, the op amps are symmetric. This is due to the fact that they are intended to be symmetric by design; however, there are slight differences between voltages that may be attributed to inconsistencies in production of the components.
 
 ## Part 2 - Op Amps and Frequency Response 
 **d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.**
+
 Yes, the two circuits performed as expected. The integrating circuit (via the oscilloscope) showed the integral of the input voltage, whereas the differentiating circuit showed the derivative of the input voltage. 
 
 # Conclusion 
