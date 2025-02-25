@@ -62,11 +62,14 @@ The gain for Circuit 3 is Voltage out divided by Voltage in.
 The input and output voltage is the same. The gain can be estimated to equal one because the voltages are equal. The frequency limit is around 100K Ohms. At this point the oscilloscope readings were illegible.
 
 ### Circuit 5: Integration Op Amp
-******INSERT PICTUREES OF DIFFERENT INPUT/OUPUT WAVEFORMS******
+![IMG_2109](https://github.com/user-attachments/assets/455e4f76-37a4-476f-b031-b60ff15d3883)
+![IMG_2110](https://github.com/user-attachments/assets/fa6d7ce2-34e8-463a-993d-6f2579c20d65)
 Upon increasing the frequency, Vin stayed constant while Vout decreased. The amplitude of both waves increased when the voltage was increased and decreased when voltage was decreased. 
 
 ### Circuit 6: Differentiating Op Amp
-******INSERT PICTUREES OF DIFFERENT INPUT/OUPUT WAVEFORMS******
+![IMG_2117](https://github.com/user-attachments/assets/0cc86e17-9bb9-421e-bc4f-8a2b744c90b5)
+By using the rate of change of Vin, the differentiating op amp can convert the original wave into a more erratic complimentary wave. 
+
 
 # Discussion 
 ## Part 1 - Limits of Op Amps
@@ -84,8 +87,12 @@ Each amplifier circuit was measured to match its expected theoretical performanc
 The maximum output voltage of an op amp circuit is limited by the power supply. The output voltage cannot be greater than the positive voltage supply or less than the negative voltage supply. The voltage must fall within that range. 
 
 **c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
+For the most part, the op amps are symmetric. This is due to the fact that they are intended to be symmetric by design; however, there are slight differences between voltages that may be attributed to inconsistencies in production of the components.
 
 ## Part 2 - Op Amps and Frequency Response 
 **d. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.**
+Yes, the two circuits performed as expected. The integrating circuit (via the oscilloscope) showed the integral of the input voltage, whereas the differentiating circuit showed the derivative of the input voltage. 
 
 # Conclusion 
+In this lab, students learned how to implement an 8 pin op amp into basic amplifying and signal conditioning circuits. The lab was split into 
+two parts: the first part encompassing the first four circuits, and the second part including the last two. Circuit one looked at the effectiveness of op amps at different voltages, and found that they are the most effective between 12V and -12V. This is demonstrated by the fact that the circuit 1 data readings show the output equaling the input in almost all cases except within that range. The oscilloscope was used to read the next five circuits, with results displayed in the pictures shown above. Circuits 2 and 3 are similarly built, except with circuit 2 having a moderate gain and circuit 3 having a high gain. The end goal of these circuits is to display how an inverting op amp changes the voltage from positive to negative, which is displayed in the results. Circuit 4 investigated the gain of a voltage follower, and results indicated that the gain was 1 due to the similarity in height between the waves for Vin and Vout. Circuit 5 illustrates how the integrating op amp changed the Vin from a sine wave to a cosine wave by integrating it. Finally, circuit 6 converts the Vin's square wave into a more erratic wave by producing an output voltage that is directly proportional to the rate of change of the input voltage - hence the name, differentiating op amp. Overall, this lab effectively prepares students to work with operational amplifiers in the engineering sector, and provides an effective introduction to the practical concept. 
